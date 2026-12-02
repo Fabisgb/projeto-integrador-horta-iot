@@ -1,2 +1,1 @@
-// Endereço centralizado da API (ao publicar no Abasthan, alteraremos apenas esta linha)
-export const API_BASE_URL = 'http://localhost:3001';
+export const API_BASE_URL = 'https://projeto-integrador-horta-iot.vercel.app';
