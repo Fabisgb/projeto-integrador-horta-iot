@@ -1,5 +1,5 @@
 const sqlite3 = require('sqlite3').verbose();
-const db = new sqlite3.Database('./verdetech.db');
+const db = new sqlite3.Database('/tmp/verdetech.db');
 
 db.serialize(() => {
   // Tabela de leituras dos sensores IoT
