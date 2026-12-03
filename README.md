@@ -24,6 +24,13 @@ Sistema **Full Stack + IoT** desenvolvido para monitoramento ambiental e automa�
 
 ## 🧠 Arquitetura e Lógica de Segurança (Porta Lógica `AND`)
 
+```mermaid
+flowchart LR
+    A["🔌 Sensores Arduino Uno (C++)<br/>Umidade (A0) • Temp. (A1) • Nível (D9/D10)"] -->|Telemetria & Trava AND| B["⚙️ API RESTful (Vercel)<br/>Node.js + Express"]
+    B <-->|Persistência SQL| C[("🗄️ Banco de Dados<br/>SQLite3")]
+    B -->|JSON em Tempo Real| D["💻 Dashboard Web (Vercel)<br/>React + Vite"]
+```
+
 O sistema opera com uma trava de segurança embarcada — replicada na regra de negócio do backend — para evitar desperdício de água e danos mecânicos ao atuador:
 
 1. **Verificação do Solo (`Umidade < 50%`):** O sensor identifica que o substrato do canteiro está seco e necessita de irrigação.
@@ -84,7 +91,7 @@ O protótipo eletrônico foi modelado e validado no **Tinkercad Circuits** utili
 
 ```bash
 # 1. Clonar este repositório
-git clone [https://github.com/Fabisgb/projeto-integrador-horta-iot.git](https://github.com/Fabisgb/projeto-integrador-horta-iot.git)
+git clone https://github.com/Fabisgb/projeto-integrador-horta-iot.git
 
 # 2. Acessar o diretório do projeto
 cd projeto-integrador-horta-iot
