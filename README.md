@@ -40,6 +40,9 @@ O protótipo eletrônico foi modelado e validado no **Tinkercad Circuits** utili
 - **Controle de Reservatório (Trava Lógica `AND`):** Medição da lâmina d'água com sensor ultrassônico **HC-SR04** (`D9` e `D10`), bloqueando o acionamento caso o tanque esteja vazio.
 - **Atuação e Proteção:** Acionamento automático do **Motor CC** (minibomba de irrigação no pino `D7`) protegido por **resistor de 100 Ω**, com sinalização visual no `LED_BUILTIN` da placa e telemetria via **Monitor Serial** (`9600 bps`).
 
+- **[Testar simulação interativa no Tinkercad](https://www.tinkercad.com/things/jKGeHpYnuuO-verdetech-iot)**
+- **[Ver código-fonte embarcado (`verdetech_iot.ino`)](./hardware/verdetech_iot.ino)**
+
 ### Mapa de Pinagem (Arduino Uno R3)
 
 | Componente | Tipo | Pino Arduino | Função no Sistema |
